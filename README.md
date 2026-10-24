@@ -95,6 +95,19 @@ including how to verify a download.
 Then follow **[Getting started](QUICKSTART.md)**: your first real run in about 15
 minutes.
 
+## Skills for your assistant
+
+A plugin for Claude Code teaches an assistant how to work with stAirCase: set a project up, run a governed task, work while you are away, certify a pull request, verify in CI, and find out what happened in a run. It lives in its own repository, [stAirCase-skills](https://github.com/b070nd/stAirCase-skills):
+
+```bash
+claude plugin marketplace add b070nd/stAirCase-skills
+claude plugin install sc@staircase
+```
+
+The skills are `SKILL.md` folders. Only the Claude Code plugin is packaged and checked.
+
+They are a second way in, not a replacement for the evidence. They enforce nothing: what holds is the change certificate, the audit chain and the CI check, whoever ran the commands. The skills tell an assistant to leave every decision to you.
+
 ## What you get
 
 | | |

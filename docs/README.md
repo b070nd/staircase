@@ -33,6 +33,7 @@ New here? Read [Concepts](concepts.md), then [Getting started](../QUICKSTART.md)
 | [Reviewing changes made elsewhere](review.md) | certify what you accept from a cloud agent's pull request |
 | [Working as a team](governance.md) | one repository for the team's rules, trusted keys and blueprints, pinned in every workspace |
 | [Governing every session in a company](managed.md) | managed settings that send every Claude Code or Codex session through stAirCase |
+| [Skills for your assistant](https://github.com/b070nd/stAirCase-skills) | a Claude Code plugin that teaches an assistant these workflows; it enforces nothing, the certificate and the CI check still do |
 | [Troubleshooting](troubleshooting.md) | common messages and what to do |
 
 ## Reference

@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pr
 
 ## [Unreleased]
 
+### Added
+
+- **The README and the documentation index point to the skills plugin.** [stAirCase-skills](https://github.com/b070nd/stAirCase-skills) is a
+  Claude Code plugin that teaches an assistant the workflows around stAirCase. It is a separate repository and a second way in: it enforces
+  nothing, and the certificate, the audit chain and the CI check stay what holds.
+
 ### Fixed
 
 - **A few lines still began with a symbol.** 1.3.0 removed the emoji from the output, but an information symbol and a circle arrow were left:
